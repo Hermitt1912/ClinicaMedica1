@@ -1,4 +1,4 @@
-
+/* Estilos utilizados para el desarrollo de este proyecto grupal */
 
 body{
     font-family: 'Montserrat', sans-serif;
@@ -41,11 +41,6 @@ h2 {
     opacity: 1;
     text-decoration: underline;
 }
-
-
-
-
-
 
 .luxury-input {
     border: none;
